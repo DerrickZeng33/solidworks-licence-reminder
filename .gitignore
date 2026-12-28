@@ -1,0 +1,17 @@
+*.dll
+*.exe
+*.pdb
+*.log
+*.zip
+*.user
+*.png
+!/tests/Reminder.png
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+.vs/
+bin/
+obj/
+Build/
