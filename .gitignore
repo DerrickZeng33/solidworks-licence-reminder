@@ -5,7 +5,7 @@
 *.zip
 *.user
 *.png
-!/tests/Reminder.png
+!/Reminder.png
 *.pfx
 *.key
 *.pem

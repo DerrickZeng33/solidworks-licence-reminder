@@ -2,7 +2,7 @@
 
 This Windows add-in asks whether you want to open the SOLIDWORKS Activation Wizard when you close the last SOLIDWORKS session. It uses the application shutdown event. It has no polling timer, background service or tray icon.
 
-![SOLIDWORKS Licence Reminder with No selected by default](tests/Reminder.png)
+![SOLIDWORKS Licence Reminder with No selected by default](Reminder.png)
 
 ## Requirements
 
@@ -33,18 +33,8 @@ The add-in cannot guarantee a reminder after a crash, a forced exit or simultane
 
 Close SOLIDWORKS and run `Uninstall.cmd` under the same Windows account. This removes the installed DLL and registration, including the machine-wide catalogue entry.
 
-## Test
-
-Close SOLIDWORKS and the Activation Wizard. In Windows PowerShell, run the following command from the repository root.
-
-```powershell
-powershell.exe -NoProfile -File .\Build.ps1 -Test
-```
-
-The tests use a simulated SOLIDWORKS session, temporary registry entries and the reminder dialog. They exercise installation scripts with a test substitute and leave the real licence untouched. Confirm the shutdown event separately in an activated SOLIDWORKS session.
+## Licence
 
 This is an independent add-in. SOLIDWORKS software and libraries are not included.
-
-## Licence
 
 The add-in is available under the [MIT License](LICENSE).
